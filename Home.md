@@ -1,0 +1,1 @@
+Welcome to the swarmsim-styling wiki! Gonna document some stuff you can do with CSS to style your Swarm Simulator game. Please feel free to contribute, because I've overstacked myself with work already.
